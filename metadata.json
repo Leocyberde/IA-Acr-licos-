@@ -1,0 +1,8 @@
+{
+  "name": "Sistema de Precificação para Acrílicos",
+  "description": "Sistema completo para cadastro de clientes, catálogo de materiais acrílicos, projetos, cálculo inteligente de orçamentos e histórico de decisões de precificação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
