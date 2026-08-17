@@ -1,0 +1,1 @@
+- [OpenAPI e Zod](openapi-zod-codegen.md) — tipos `integer` no OpenAPI geram `zod.int()` incompatível com a versão Zod instalada.

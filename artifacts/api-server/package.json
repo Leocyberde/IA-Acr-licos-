@@ -1,0 +1,12 @@
+{
+  "name": "@workspace/api-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m uvicorn python_app.main:app --host 0.0.0.0 --port ${PORT:-8080}",
+    "build": "python3 -m compileall -q python_app",
+    "start": "python3 -m uvicorn python_app.main:app --host 0.0.0.0 --port ${PORT:-8080}",
+    "typecheck": "python3 -m compileall -q python_app"
+  }
+}
